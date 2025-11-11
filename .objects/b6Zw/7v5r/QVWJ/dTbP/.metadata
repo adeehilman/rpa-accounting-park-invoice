@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Purchase OrderScheduli…",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "dTbPvn4MmUusn6uBIsEpGg",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/dTbPvn4MmUusn6uBIsEpGg",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/QVWJOmoPDEG8honE2CQCbQ",
+  "Created": "2025-11-07T03:34:14.4098291Z",
+  "Updated": "2025-11-07T03:34:14.4098291Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

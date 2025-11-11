@@ -1,0 +1,14 @@
+﻿{
+  "Name": "TabStrip HEADER",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "wT2C51WTyki4f1BqfCaZXQ",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/wT2C51WTyki4f1BqfCaZXQ",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/TeZ8huRmf06WvwgSneE7ZA",
+  "Created": "2025-11-07T03:05:48.2635362Z",
+  "Updated": "2025-11-07T03:05:48.2635362Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

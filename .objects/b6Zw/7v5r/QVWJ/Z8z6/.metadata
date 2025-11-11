@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Invoice Date…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "Z8z6sWa-CUmtNhxKrOly1w",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/Z8z6sWa-CUmtNhxKrOly1w",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/QVWJOmoPDEG8honE2CQCbQ",
+  "Created": "2025-11-07T03:13:56.4871862Z",
+  "Updated": "2025-11-07T03:13:56.4871862Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

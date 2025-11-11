@@ -1,0 +1,13 @@
+﻿{
+  "Name": "List of Inbound Deliveries",
+  "Type": "Screen",
+  "Id": "Y7IGMyew70GMsvo-WUDwhg",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/Y7IGMyew70GMsvo-WUDwhg",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/7v5rP5bfa0O4ve4vTHvpCg",
+  "Created": "2025-10-27T07:47:24.7284539Z",
+  "Updated": "2025-10-27T07:47:24.7284539Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

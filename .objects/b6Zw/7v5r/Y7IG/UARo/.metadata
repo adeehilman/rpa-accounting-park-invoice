@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Save File",
+  "Type": "Element",
+  "Id": "UARoyki1VUCKsrNWF_l34w",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/UARoyki1VUCKsrNWF_l34w",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/Y7IGMyew70GMsvo-WUDwhg",
+  "Created": "2025-10-29T09:39:21.6410382Z",
+  "Updated": "2025-10-29T09:39:21.6410382Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

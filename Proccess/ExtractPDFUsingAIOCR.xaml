@@ -1,0 +1,211 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="ExtractPDFUsingAIOCR" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="supplierName" Type="InArgument(x:String)" />
+    <x:Property Name="locationPath" Type="InArgument(x:String)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>ExtractPDFUsingAIOCR_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="ExtractPDFUsingAIOCR" sap:VirtualizedContainerService.HintSize="1012,774" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="600,750" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <Sequence DisplayName="Sequence - Extract PDF using AI OCR" sap:VirtualizedContainerService.HintSize="570,630" sap2010:WorkflowViewState.IdRef="Sequence_3">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" DisplayName="DRPAAccountingPenyesuaian SPPB PPFTZ Customer" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="540,558" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="{x:Null}" IsIncognito="{x:Null}" OpenMode="Always" OutUiElement="{x:Null}" ScopeGuid="984d61d8-5771-4f7b-b9bd-bcb93555b08c" Timeout="{x:Null}" UserDataFolderMode="{x:Null}" UserDataFolderPath="{x:Null}" Version="V2" WebDriverMode="{x:Null}" WindowResize="Maximize">
+          <uix:NApplicationCard.Body>
+            <ActivityAction x:TypeArguments="x:Object">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+              </ActivityAction.Argument>
+              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="540,510" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <uix:NTypeInto ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickBeforeMode="Single" ClipboardMode="Never" ContinueOnError="{x:Null}" DelayAfter="5" DelayBefore="3" DelayBetweenKeys="{x:Null}" DeselectAfter="{x:Null}" DisplayName="Type Into" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="984d61d8-5771-4f7b-b9bd-bcb93555b08c" SecureText="{x:Null}" Text="[&quot;D:\RPA\Accounting\Park Invoice AP\Input\&quot;+ supplierName +&quot;\INVOICE&quot; + &quot;[k(Enter)]&quot;]" Timeout="{x:Null}" Version="V5" />
+                <ui:RetryScope ContinueOnError="False" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="510,414" sap2010:WorkflowViewState.IdRef="RetryScope_1" LogRetriedExceptions="{x:Null}" NumberOfRetries="5" RetriedExceptionsLogLevel="Info" RetryInterval="00:00:05">
+                  <ui:RetryScope.ActivityBody>
+                    <ActivityAction>
+                      <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="450,24" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </ActivityAction>
+                  </ui:RetryScope.ActivityBody>
+                  <ui:RetryScope.Condition>
+                    <ActivityFunc x:TypeArguments="x:Boolean">
+                      <uix:NCheckState ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Check App State 'Press Enter to close.'" Exists="{x:Null}" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="480,240" sap2010:WorkflowViewState.IdRef="NCheckState_1" InUiElement="{x:Null}" OutUiElement="{x:Null}" Result="{x:Null}" ScopeIdentifier="984d61d8-5771-4f7b-b9bd-bcb93555b08c" Timeout="1" Version="V5">
+                        <uix:NCheckState.IfExists>
+                          <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:MessageBox AutoCloseAfter="00:00:01" Buttons="{x:Null}" Caption="{x:Null}" ChosenButton="{x:Null}" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;appear&quot;]" TopMost="{x:Null}" />
+                          </Sequence>
+                        </uix:NCheckState.IfExists>
+                        <uix:NCheckState.IfNotExists>
+                          <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Sequence>
+                        </uix:NCheckState.IfNotExists>
+                        <uix:NCheckState.Target>
+                          <uix:TargetAnchorable CVScreenId="2be10e3f-fcbd-4246-8372-3bae663406b5" ContentHash="8y4f6fyZzkyt5N1sILkgBQ" CvTextArea="9, 779, 42, 16" CvTextArgument="Done!" CvType="Text" DesignTimeRectangle="9, 779, 43, 16" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="9f4a4a1d-7d43-403f-af9c-c20eb748e625" InformativeScreenshot="65c4ef57d37256d489fa0dfabac27c01.png" Reference="l46pHewwpkiPkruCI6w1vg/0YsuDqDaQ0WyvyhDIcJbGw" ScopeSelectorArgument="&lt;wnd app='ocr_spbb.exe' cls='ConsoleWindowClass' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:NCheckState.Target>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </uix:NCheckState>
+                    </ActivityFunc>
+                  </ui:RetryScope.Condition>
+                </ui:RetryScope>
+              </Sequence>
+            </ActivityAction>
+          </uix:NApplicationCard.Body>
+          <uix:NApplicationCard.TargetApp>
+            <uix:TargetApp Area="577, 388, 993, 519" ContentHash="fipwC_rnkEiBDqKcoREVXg" FilePath="D:\RPA\Accounting\Park Invoice AP\dist\invoice_extractor\invoice_extractor.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAgbSURBVFhHnVcLUBRXFm0gfE1EUEGQj/IR8AM6/CUggiAMAwgxIiCuFRzlj24sxogCAkIwKiwwfgigQpQQFHCDKB/RxVKiZSQiIboxxERjsNxK3MKq7LJrn73dMw4zOGaJp+pU9e3peee8++59r5tRRn2G1uIvK2Yc/bbe6ruHLfP+9X2zwy/fNNj2dpUYZx4WM3ryx/4YBGJtogXRXWtphpCP1aElSyf4lyaLMbZ3IdgvvcB+HQj27yHElWBv++HWMasvyISO/HFuYD3iHGZJojfjEBHNzPFPZWZ7FDKmzjXMDMdzjJHNV4yh9WNmislzRudNaBoYwjbnAgzXlLbKR1DFYLnhObbLDrjmBvabILD3o8A+eBf4IRrst6F4/pUPfD0trjPTbG7TwP9gDGayjPYUMBqaoL9PivY7z2NWUv2vdK0EmoldTHFjd+nCZ+hxAPq9wQ6Hg/05DhhZBzxaS2ZWkalA+LvoqB14srTbcgLWW5pAmvoUy2ASuiNZtPsULkrdgUtOwC1fsD/Q7B8nABzJCPtgNZ8FfxddtQNPljYby2G/vY0zYEOxDMZBWXGivCb0HHQH+zcnsAOcAUo7ifMciQf7cA1GB4IR7aMD65kMzIwY6OuoF/k9Wq/NxcK8bmi4bfahWAYtj+TlwtxG9FAGOANQMvDs3mo8uBqIR30r8M/bQozdDcN/7qzEb/1+eHLRlUzbIjbAAJoa6gUn0iIsDYsLLkA/ULKaYjkEYsfA7fW8ASgZGHsQi4d9Qfwy8Fl4FAtQJvDjO7KaoDoBdcjzW28jO2GaWsGJNPOLhYAMGK/ak0GxHAKxoU/mx2TATcXAo+vUflwNKJaCCvLneFlNkBlpkQAxInM8vroMw63z1QpO5IwlwXAv7IZpzL5iisfhmlT5jDOgXAMvDKhyHW+EJSPGRrKOqClagJFO50ktwzQ7N3iRAYuEimMUj8MlsezeCwOvzABHPguxfFGerHBHyjor/HrNDyPnF0zKgIHpXCzd00XdUNVB8Tic1n/Ue6Hy5SXg21DJAJd+rg7Y+5HUliHA18tp3/DCyOd2CgOmpqbYv38/kpKSXjKgTbuh755OzEuqGaB4HPZxHzb+fwOyTQm0RzSW2GGeGaOgPZGGUTAqKgqjo6Oora2Fjo7q5uWb3w6nlKNP6Hocc94tLOuudFWpgZEboYqZ8+TW/qcYvvpr8+aoDKqOzs7OGB4expUrV/isvLjvnfUJFr/fwDKum3QplsE8MkfSXSEAe9GRdsK3ZW3GFRwJKzLAtSJ3NtwTojbHSkXsVczNzcXTp0/h5OSkuOeW/Bd4Z7dwu6E1xTIYBWWtP1dG+8AFe4A7Cb8Tyc4CZQNcTJnB3WAckpirCKmjUEgb19gYRCKRyn3ndTnwL2gHZcCLYhne8EwOKi2IADrmAn1LwA7RUcyJcWsu73t+9sMiYHAZxKK3VAadSEdHR37mEonkpd+cItOwoug83gzYFkWxHK6bFgZlFOGnE9Zg6UBib3jKjmQuE9xycEczdz0UgLunnWBooDroRAYEBCAkJETtby6xOxBMBkwjdqdQLIdAbOyyuRIxmZnol5pSMS4Ae53OBqoHDPrzwuxtX3xRS9U/W/35r6mlDf1pJjCydIDZfG/M8QyDY1ACXKIz4bFhN3zTK7AiuwGhReewkmi9dm8B/U8OgVjDYcOB39zTpNDT1UKYuzZKk43QUmCG1hIbSHcuREyUMywXecHaIxQOgXFwWZUKz4RdWJZaipXbjyM8/zQiCloQUdiKcGJE4RlE7Pkrwvd8DlERxzaEFZ2FkMiZsF9fVi1Xl8Emfu/3HltrsGgdHZlrJHBNLIbPlsNYvr0OgR98gqDsEwjOPomQXTSLnE8hzCVm10GYVYXwbRVY+4EUG/MOYUtxFXYeqEHJwWNIKqh6hYl2zE+sPCuXlsEqpuiqa2Y1OBNe79fCZ9sx+GYdR8BWKeKy9mHTzgPYml+GXSXlKCmTQnroMOrq6tDa2oquri709PTg0qVLuHz5Mt/7fX19qD5+8pWZcEk60i+XlsF8dcHpJRkfQ9XEUaTlfITGxkacOnUKzc3NOHPmDNra2tDe3o6Ojg50d3crxHt7exXi165dw2dNTQjnl+VlE4KUqhG5tAwmkbmVi9KrMNHE5p37Xkv8xo0b6OzsRPiuE2prwvvPx/9LtfeGXJ42o9Ad2fNTD2OiiXjJvtcSv3nzJn8dJjmitjADdnzK7Yaz5fIMYxCw7T2H5EPgTaSNm4jcuvd3xZXXXFm8v78fAwMDiJYcVHSHjDITwvxWzoCbXJ7eDb1SQuw2H8REE8tTPvzDM38hPjg4iD/lHqE6aFbbolOWbQ2XyxMEYhfr98oxbuIIvxzu4mLewOuIDw0NIb24ht8j1JkwEWZvkqsTBGKTWfH7MFdcqWTiMBZvPsAX4euI37lzB9lldeC+O16YCMn5DMuz6uGSWPGjhtumWXJ1gkCsafxO4ahlYgWZkCpMLEiW8v0+2TXnrjmDZ8+efd7Q0PA4dXtBj3V0/g76ANqguzRtJek4E2dyenLlcWi8ZRZlJJI8k5mohC2ZsN1YgYNHqvklaGlpQX19PVteXv7vvLy80fT09CdxcXH3g4OD+wUCwXlLS8vqqVOn5ujp6SVoamr60ZACohNxLtGMOI04/oGrBvr0JeumPdcrW8vcOZUxtIpn9IzCp0+fsdrQ0DBMV1fXT0NDw5WecybOJzoQbYncy4UF0ZxoQpxONCJOJU4hct+C3BsQ1/dKM2eY/wFOha+/qX5m8AAAAABJRU5ErkJggg==" InformativeScreenshot="d808199741966197862f5f3af661e108.png" Selector="&lt;wnd app='invoice_extractor.exe' cls='ConsoleWindowClass' title='D:\RPA\Accounting\Park Invoice AP\dist\invoice_extractor\invoice*' /&gt;" Version="V2" />
+          </uix:NApplicationCard.TargetApp>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </uix:NApplicationCard>
+      </Sequence>
+      <ui:MoveFile ContinueOnError="{x:Null}" Destination="[&quot;D:\RPA\Accounting\Park Invoice AP\Input\&quot;+supplierName+&quot;\dist\invoice_extracted.xlsx&quot;]" DestinationResource="{x:Null}" DisplayName="Move File" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="MoveFile_1" Path="[&quot;D:\RPA\Accounting\Park Invoice AP\Input\&quot;+ supplierName +&quot;\INVOICE\invoice_extracted.xlsx&quot;]" PathResource="{x:Null}" />
+    </Sequence>
+  </Sequence>
+</Activity>

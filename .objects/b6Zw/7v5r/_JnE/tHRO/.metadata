@@ -1,0 +1,14 @@
+﻿{
+  "Name": "UserArea usr(1)",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "tHROPz7IX02R4A-DMPOdug",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/tHROPz7IX02R4A-DMPOdug",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/_JnEXAKi-kO5GzSYOlarNg",
+  "Created": "2025-11-04T10:18:38.3152761Z",
+  "Updated": "2025-11-04T10:18:38.3152761Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Save As(1)",
+  "Type": "Screen",
+  "Id": "EoO-n59IeEOjS5eN1GI_sg",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/EoO-n59IeEOjS5eN1GI_sg",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/7v5rP5bfa0O4ve4vTHvpCg",
+  "Created": "2025-11-04T09:58:03.1110525Z",
+  "Updated": "2025-11-04T09:58:03.1110525Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

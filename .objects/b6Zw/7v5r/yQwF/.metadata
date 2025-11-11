@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Layout Choose",
+  "Type": "Screen",
+  "Id": "yQwFBbeyYEag3inrjhUfeQ",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/yQwFBbeyYEag3inrjhUfeQ",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/7v5rP5bfa0O4ve4vTHvpCg",
+  "Created": "2025-10-27T10:13:28.8690398Z",
+  "Updated": "2025-10-27T10:13:28.8690398Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

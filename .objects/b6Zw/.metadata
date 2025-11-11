@@ -1,0 +1,12 @@
+﻿{
+  "Name": "GL Account Line Item Display GL View",
+  "Type": "App",
+  "Id": "b6ZwwemhgkGGPC1zE2bKLw",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/b6ZwwemhgkGGPC1zE2bKLw",
+  "Created": "2025-10-24T08:44:40.1549164Z",
+  "Updated": "2025-10-24T08:44:40.1549164Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "GL Account Line Item Display GL View",
+  "Type": "Screen",
+  "Id": "1tIMe1_r2EmIaIPxmIiPrQ",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/1tIMe1_r2EmIaIPxmIiPrQ",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/7v5rP5bfa0O4ve4vTHvpCg",
+  "Created": "2025-10-24T08:44:40.348118Z",
+  "Updated": "2025-10-24T08:44:40.348118Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

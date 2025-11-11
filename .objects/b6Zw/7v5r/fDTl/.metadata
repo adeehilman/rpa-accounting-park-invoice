@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Inbound Delivery Monitor",
+  "Type": "Screen",
+  "Id": "fDTl6UOwCk-yL_-zGp-n8w",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/fDTl6UOwCk-yL_-zGp-n8w",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/7v5rP5bfa0O4ve4vTHvpCg",
+  "Created": "2025-10-24T08:50:02.8468554Z",
+  "Updated": "2025-10-24T08:50:02.8468554Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

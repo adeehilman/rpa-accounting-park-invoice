@@ -1,0 +1,14 @@
+﻿{
+  "Name": "List Inbound Deliveries",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "oL2RQEPzq0amPOYLy1facw",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/oL2RQEPzq0amPOYLy1facw",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/1tIMe1_r2EmIaIPxmIiPrQ",
+  "Created": "2025-10-28T04:30:29.2760213Z",
+  "Updated": "2025-10-28T04:30:29.2760213Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

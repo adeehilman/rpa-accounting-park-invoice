@@ -1,0 +1,14 @@
+﻿{
+  "Name": "EXPORT.XLSX",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ASgFXHVSZUijiHXBLi9mKg",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/ASgFXHVSZUijiHXBLi9mKg",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/NqE5xHHrcEWTD8il_8lMXQ",
+  "Created": "2025-10-29T09:51:42.5997076Z",
+  "Updated": "2025-10-29T09:51:42.5997076Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
