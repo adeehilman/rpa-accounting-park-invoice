@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="u1VJfswruE2j5qlknSKjLw" Reference="JrDxz9CdykmW7n75cQD5bA/WTSJ-KaSy0mM4OnHITLRnA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="66, 737, 65, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap colTooltip='Invoice Item' id='usr/subHEADER_AND_ITEMS:SAPLMR1M:6005/subITEMS:SAPLMR1M:6010/tabsITEMTAB/tabpITEMS_PO/ssubTABS:SAPLMR1M:6020/subITEM:SAPLMR1M:6310/tblSAPLMR1MTC_MR1M' tableRow='0' /&gt;" Guid="6ad3cc2e-e9cd-4fd8-8980-f2a170c570b4" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Park Incoming Invoice: Company Code PTSN' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6fcbbcee0c7f0236ead77799a8dbb0c5.png" xmlns="">0zfiS-3F1IECChexFNfVo0g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

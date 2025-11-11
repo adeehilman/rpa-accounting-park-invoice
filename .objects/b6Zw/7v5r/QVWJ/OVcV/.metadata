@@ -1,0 +1,14 @@
+﻿{
+  "Name": "56,231.35",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "OVcVjZISxUCpxEfOqZ76hA",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/OVcVjZISxUCpxEfOqZ76hA",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/QVWJOmoPDEG8honE2CQCbQ",
+  "Created": "2025-11-11T04:17:23.3880746Z",
+  "Updated": "2025-11-11T04:17:23.3880746Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
