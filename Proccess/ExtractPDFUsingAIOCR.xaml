@@ -109,45 +109,52 @@
       <AssemblyReference>System.Linq.Expressions</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="ExtractPDFUsingAIOCR" sap:VirtualizedContainerService.HintSize="1012,774" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="ExtractPDFUsingAIOCR" sap:VirtualizedContainerService.HintSize="1012,1038" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence sap:VirtualizedContainerService.HintSize="600,750" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence sap:VirtualizedContainerService.HintSize="600,1014" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <Sequence DisplayName="Sequence - Extract PDF using AI OCR" sap:VirtualizedContainerService.HintSize="570,630" sap2010:WorkflowViewState.IdRef="Sequence_3">
+      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;ExtractPDFUsingAIOCR: process &quot; + supplierName]">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </ui:LogMessage>
+      <Sequence DisplayName="Sequence - Extract PDF using AI OCR" sap:VirtualizedContainerService.HintSize="570,750" sap2010:WorkflowViewState.IdRef="Sequence_3">
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             <x:Boolean x:Key="IsPinned">False</x:Boolean>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
-        <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" DisplayName="DRPAAccountingPenyesuaian SPPB PPFTZ Customer" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="540,558" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="{x:Null}" IsIncognito="{x:Null}" OpenMode="Always" OutUiElement="{x:Null}" ScopeGuid="984d61d8-5771-4f7b-b9bd-bcb93555b08c" Timeout="{x:Null}" UserDataFolderMode="{x:Null}" UserDataFolderPath="{x:Null}" Version="V2" WebDriverMode="{x:Null}" WindowResize="Maximize">
+        <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" DisplayName="DRPAAccounting Parking Invoice AP" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="540,678" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" OpenMode="Always" ScopeGuid="984d61d8-5771-4f7b-b9bd-bcb93555b08c" Version="V2" WindowResize="Maximize">
           <uix:NApplicationCard.Body>
             <ActivityAction x:TypeArguments="x:Object">
               <ActivityAction.Argument>
                 <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
               </ActivityAction.Argument>
-              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="540,510" sap2010:WorkflowViewState.IdRef="Sequence_7">
+              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="540,606" sap2010:WorkflowViewState.IdRef="Sequence_7">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <uix:NTypeInto ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickBeforeMode="Single" ClipboardMode="Never" ContinueOnError="{x:Null}" DelayAfter="5" DelayBefore="3" DelayBetweenKeys="{x:Null}" DeselectAfter="{x:Null}" DisplayName="Type Into" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="984d61d8-5771-4f7b-b9bd-bcb93555b08c" SecureText="{x:Null}" Text="[&quot;D:\RPA\Accounting\Park Invoice AP\Input\&quot;+ supplierName +&quot;\INVOICE&quot; + &quot;[k(Enter)]&quot;]" Timeout="{x:Null}" Version="V5" />
-                <ui:RetryScope ContinueOnError="False" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="510,414" sap2010:WorkflowViewState.IdRef="RetryScope_1" LogRetriedExceptions="{x:Null}" NumberOfRetries="5" RetriedExceptionsLogLevel="Info" RetryInterval="00:00:05">
+                <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DelayAfter="5" DelayBefore="3" DisplayName="Type Into" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="984d61d8-5771-4f7b-b9bd-bcb93555b08c" Text="[&quot;D:\RPA\Accounting\Park Invoice AP\Input\&quot;+ supplierName +&quot;\INVOICE&quot; + &quot;[k(Enter)]&quot;]" Version="V5" />
+                <ui:RetryScope LogRetriedExceptions="{x:Null}" ContinueOnError="False" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="510,510" sap2010:WorkflowViewState.IdRef="RetryScope_1" NumberOfRetries="5" RetriedExceptionsLogLevel="Info" RetryInterval="00:00:05">
                   <ui:RetryScope.ActivityBody>
                     <ActivityAction>
-                      <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="450,24" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                      <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_4">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                             <x:Boolean x:Key="IsPinned">False</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
@@ -156,16 +163,17 @@
                   </ui:RetryScope.ActivityBody>
                   <ui:RetryScope.Condition>
                     <ActivityFunc x:TypeArguments="x:Boolean">
-                      <uix:NCheckState ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Check App State 'Press Enter to close.'" Exists="{x:Null}" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="480,240" sap2010:WorkflowViewState.IdRef="NCheckState_1" InUiElement="{x:Null}" OutUiElement="{x:Null}" Result="{x:Null}" ScopeIdentifier="984d61d8-5771-4f7b-b9bd-bcb93555b08c" Timeout="1" Version="V5">
+                      <uix:NCheckState DisplayName="Check App State 'Press Enter to close.'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="480,288" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="984d61d8-5771-4f7b-b9bd-bcb93555b08c" Timeout="1" Version="V5">
                         <uix:NCheckState.IfExists>
-                          <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                          <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="480,144" sap2010:WorkflowViewState.IdRef="Sequence_5">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
-                            <ui:MessageBox AutoCloseAfter="00:00:01" Buttons="{x:Null}" Caption="{x:Null}" ChosenButton="{x:Null}" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;appear&quot;]" TopMost="{x:Null}" />
+                            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:01" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;appear&quot;]" />
+                            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DelayAfter="5" DelayBefore="3" DisplayName="Type Into" EmptyFieldMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="984d61d8-5771-4f7b-b9bd-bcb93555b08c" Text="%[k(Enter)]" Version="V5" />
                           </Sequence>
                         </uix:NCheckState.IfExists>
                         <uix:NCheckState.IfNotExists>
@@ -179,7 +187,7 @@
                           </Sequence>
                         </uix:NCheckState.IfNotExists>
                         <uix:NCheckState.Target>
-                          <uix:TargetAnchorable CVScreenId="2be10e3f-fcbd-4246-8372-3bae663406b5" ContentHash="8y4f6fyZzkyt5N1sILkgBQ" CvTextArea="9, 779, 42, 16" CvTextArgument="Done!" CvType="Text" DesignTimeRectangle="9, 779, 43, 16" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="9f4a4a1d-7d43-403f-af9c-c20eb748e625" InformativeScreenshot="65c4ef57d37256d489fa0dfabac27c01.png" Reference="l46pHewwpkiPkruCI6w1vg/0YsuDqDaQ0WyvyhDIcJbGw" ScopeSelectorArgument="&lt;wnd app='ocr_spbb.exe' cls='ConsoleWindowClass' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive" />
+                          <uix:TargetAnchorable CVScreenId="6f6b94a7-9154-4ed4-bb7e-b1ffa217fda2" CvTextArea="7, 352, 176, 13" CvTextArgument="Press Enter to exit..." CvType="Text" DesignTimeRectangle="7, 352, 176, 13" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="05fdc40b-e7f4-4685-944b-3c0081697ed9" InformativeScreenshot="d03a76efe7069404e28293b034ba168a.png" ScopeSelectorArgument="&lt;wnd app='invoice_extractor.exe' cls='ConsoleWindowClass' title='D:\RPA\Accounting\Park Invoice AP\dist\invoice_extractor\invoice*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive" />
                         </uix:NCheckState.Target>
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -205,7 +213,24 @@
           </sap:WorkflowViewStateService.ViewState>
         </uix:NApplicationCard>
       </Sequence>
-      <ui:MoveFile ContinueOnError="{x:Null}" Destination="[&quot;D:\RPA\Accounting\Park Invoice AP\Input\&quot;+supplierName+&quot;\dist\invoice_extracted.xlsx&quot;]" DestinationResource="{x:Null}" DisplayName="Move File" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="MoveFile_1" Path="[&quot;D:\RPA\Accounting\Park Invoice AP\Input\&quot;+ supplierName +&quot;\INVOICE\invoice_extracted.xlsx&quot;]" PathResource="{x:Null}" />
+      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="DeleteFileIfExists - Invoke Workflow File (Helpers\DeleteFileIfExists.xaml)" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Helpers\DeleteFileIfExists.xaml">
+        <ui:InvokeWorkflowFile.Arguments>
+          <InArgument x:TypeArguments="x:String" x:Key="fileInput">["D:\RPA\Accounting\Park Invoice AP\Input\"+supplierName+"\dist\invoice_extracted.xlsx"]</InArgument>
+        </ui:InvokeWorkflowFile.Arguments>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </ui:InvokeWorkflowFile>
+      <ui:MoveFile ContinueOnError="{x:Null}" DestinationResource="{x:Null}" PathResource="{x:Null}" Destination="[&quot;D:\RPA\Accounting\Park Invoice AP\Input\&quot;+supplierName+&quot;\dist\invoice_extracted.xlsx&quot;]" DisplayName="Move File" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="MoveFile_1" Path="[&quot;D:\RPA\Accounting\Park Invoice AP\Input\&quot;+ supplierName +&quot;\INVOICE\invoice_extracted.xlsx&quot;]" />
+      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;ExtractPDFUsingAIOCR: completed &quot; + supplierName]">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </ui:LogMessage>
     </Sequence>
   </Sequence>
 </Activity>
