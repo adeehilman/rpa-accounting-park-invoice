@@ -1,20 +1,8 @@
 <Activity mc:Ignorable="sap sap2010" x:Class="PairingExcel" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <x:Members>
-    <x:Property Name="fileName_InDir" Type="InArgument(x:String)">
-      <x:Property.Attributes>
-        <RequiredArgumentAttribute />
-      </x:Property.Attributes>
-    </x:Property>
-    <x:Property Name="filePairing_InDir" Type="InArgument(x:String)">
-      <x:Property.Attributes>
-        <RequiredArgumentAttribute />
-      </x:Property.Attributes>
-    </x:Property>
-    <x:Property Name="fileSource_InDir" Type="InArgument(x:String)">
-      <x:Property.Attributes>
-        <RequiredArgumentAttribute />
-      </x:Property.Attributes>
-    </x:Property>
+    <x:Property Name="fileName_InDir" Type="InArgument(x:String)" />
+    <x:Property Name="filePairing_InDir" Type="InArgument(x:String)" />
+    <x:Property Name="fileSource_InDir" Type="InArgument(x:String)" />
   </x:Members>
   <VisualBasic.Settings>
     <x:Null />
@@ -127,7 +115,7 @@
       <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="PairingExcel" sap:VirtualizedContainerService.HintSize="934,577.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="PairingExcel" sap:VirtualizedContainerService.HintSize="1012,3733" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="fileSource" />
       <Variable x:TypeArguments="x:String" Name="filePairing" />
@@ -139,7 +127,7 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence sap2010:Annotation.AnnotationText="Buatkan helpers untuk config folders" DisplayName="Get File Excel" sap:VirtualizedContainerService.HintSize="480,145" sap2010:WorkflowViewState.IdRef="Sequence_20">
+    <Sequence sap2010:Annotation.AnnotationText="FilePairing yang Out, FIleSource yang In" DisplayName="Get File Excel" sap:VirtualizedContainerService.HintSize="670,193" sap2010:WorkflowViewState.IdRef="Sequence_20">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -147,59 +135,106 @@
           <x:Boolean x:Key="IsPinned">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
+      <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="CommentOut_4">
+        <ui:CommentOut.Body>
+          <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_27">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
+              <ui:MultipleAssign.AssignOperations>
+                <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[fileSource]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String">[fileSource_InDir]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[filePairing]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String">[filePairing_InDir]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[fileName]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String">[fileName_InDir]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
+                </scg:List>
+              </ui:MultipleAssign.AssignOperations>
+            </ui:MultipleAssign>
+          </Sequence>
+        </ui:CommentOut.Body>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </ui:CommentOut>
+      <ui:MultipleAssign DisplayName="dev: Multiple Assign" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="MultipleAssign_6">
         <ui:MultipleAssign.AssignOperations>
           <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
-            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_6">
               <ui:AssignOperation.To>
                 <OutArgument x:TypeArguments="x:String">[fileSource]</OutArgument>
               </ui:AssignOperation.To>
               <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:String">[fileSource_InDir]</InArgument>
+                <InArgument x:TypeArguments="x:String">D:\RPA\Accounting\Park Invoice AP\Input\ATI\PARK MONITORING ATI.xlsx</InArgument>
               </ui:AssignOperation.Value>
             </ui:AssignOperation>
-            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_7">
               <ui:AssignOperation.To>
                 <OutArgument x:TypeArguments="x:String">[filePairing]</OutArgument>
               </ui:AssignOperation.To>
               <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:String">[filePairing_InDir]</InArgument>
+                <InArgument x:TypeArguments="x:String">D:\RPA\Accounting\Park Invoice AP\Output\ATI\ATI 20251113.XLSX</InArgument>
               </ui:AssignOperation.Value>
             </ui:AssignOperation>
-            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_8">
               <ui:AssignOperation.To>
                 <OutArgument x:TypeArguments="x:String">[fileName]</OutArgument>
               </ui:AssignOperation.To>
               <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:String">[fileName_InDir]</InArgument>
+                <InArgument x:TypeArguments="x:String">ATI 20251113.XLSX</InArgument>
               </ui:AssignOperation.Value>
             </ui:AssignOperation>
           </scg:List>
         </ui:MultipleAssign.AssignOperations>
       </ui:MultipleAssign>
     </Sequence>
-    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:02" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="480,48" sap2010:WorkflowViewState.IdRef="MessageBox_7" Text="[fileName]" />
-    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="480,48" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;PairingExcel: process &quot; + fileName]">
+    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:02" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="670,48" sap2010:WorkflowViewState.IdRef="MessageBox_7" Text="[fileName]" />
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="670,48" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;PairingExcel: process &quot; + fileName]">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ui:LogMessage>
-    <Sequence DisplayName="Sequence - Use Excel source" sap:VirtualizedContainerService.HintSize="660,2478" sap2010:WorkflowViewState.IdRef="Sequence_4">
+    <Sequence DisplayName="Sequence - Use Excel source" sap:VirtualizedContainerService.HintSize="670,3372" sap2010:WorkflowViewState.IdRef="Sequence_4">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
           <x:Boolean x:Key="IsPinned">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <Sequence DisplayName="Sequence - ATI  conditional" sap:VirtualizedContainerService.HintSize="630,336" sap2010:WorkflowViewState.IdRef="Sequence_21">
+      <Sequence DisplayName="Sequence - ATI  conditional" sap:VirtualizedContainerService.HintSize="640,336" sap2010:WorkflowViewState.IdRef="Sequence_21">
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
-        <If Condition="[fileName_InDir.Contains(&quot;ATI&quot;)]" sap:VirtualizedContainerService.HintSize="480,264" sap2010:WorkflowViewState.IdRef="If_4">
+        <If Condition="[fileName.Contains(&quot;ATI&quot;)]" sap:VirtualizedContainerService.HintSize="480,264" sap2010:WorkflowViewState.IdRef="If_4">
           <If.Then>
             <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_22">
               <sap:WorkflowViewStateService.ViewState>
@@ -248,13 +283,13 @@
           </If.Else>
         </If>
       </Sequence>
-      <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="630,2094" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+      <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="640,2964" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
         <ueab:ExcelProcessScopeX.Body>
           <ActivityAction x:TypeArguments="ui:IExcelProcess">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="630,2022" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="640,2892" sap2010:WorkflowViewState.IdRef="Sequence_2">
               <Sequence.Variables>
                 <Variable x:TypeArguments="x:String" Name="variable1" />
               </Sequence.Variables>
@@ -263,13 +298,13 @@
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" sap2010:Annotation.AnnotationText="" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="600,1974" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[fileSource_InDir]">
+              <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" sap2010:Annotation.AnnotationText="" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="610,2844" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[fileSource]">
                 <ueab:ExcelApplicationCard.Body>
                   <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
                     <ActivityAction.Argument>
                       <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="ExcelFileSource" />
                     </ActivityAction.Argument>
-                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="600,1877" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="610,2747" sap2010:WorkflowViewState.IdRef="Sequence_5">
                       <Sequence.Variables>
                         <Variable x:TypeArguments="x:Int32" Name="LastRow" />
                         <Variable x:TypeArguments="x:String" Name="pairingValue" />
@@ -280,25 +315,25 @@
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <ueab:FindFirstLastDataRowX FirstRowIndex="{x:Null}" sap2010:Annotation.AnnotationText="TODO: Sheet need custom and dynamically" BlankRowsToSkip="1" ColumnName="[columnName]" ConfigureLastRowAs="LastPopulatedRow" DisplayName="Find First/Last Data Row" FirstRowOffset="0" HasHeaders="True" sap:VirtualizedContainerService.HintSize="570,73" sap2010:WorkflowViewState.IdRef="FindFirstLastDataRowX_1" LastRowIndex="[LastRow]" LastRowOffset="0" Range="[ExcelFileSource.SelectedSheet]" VisibleRowsOnly="False">
+                      <ueab:FindFirstLastDataRowX FirstRowIndex="{x:Null}" sap2010:Annotation.AnnotationText="TODO: Sheet need custom and dynamically" BlankRowsToSkip="1" ColumnName="[columnName]" ConfigureLastRowAs="LastPopulatedRow" DisplayName="Find First/Last Data Row" FirstRowOffset="0" HasHeaders="True" sap:VirtualizedContainerService.HintSize="580,73" sap2010:WorkflowViewState.IdRef="FindFirstLastDataRowX_1" LastRowIndex="[LastRow]" LastRowOffset="0" Range="[ExcelFileSource.SelectedSheet]" VisibleRowsOnly="False">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
                       </ueab:FindFirstLastDataRowX>
-                      <ueab:ReadCellValueX Cell="[ExcelFileSource.SelectedSheet.Cell(&quot;A&quot;+ LastRow.ToString)]" DisplayName="Read Cell Value" GetFormattedText="True" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="ReadCellValueX_1">
+                      <ueab:ReadCellValueX Cell="[ExcelFileSource.SelectedSheet.Cell(&quot;A&quot;+ LastRow.ToString)]" DisplayName="Read Cell Value" GetFormattedText="True" sap:VirtualizedContainerService.HintSize="580,48" sap2010:WorkflowViewState.IdRef="ReadCellValueX_1">
                         <ueab:ReadCellValueX.SaveTo>
                           <OutArgument x:TypeArguments="x:String">[pairingValue]</OutArgument>
                         </ueab:ReadCellValueX.SaveTo>
                       </ueab:ReadCellValueX>
-                      <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" sap2010:Annotation.AnnotationText="Pairing Park Monitoring to File Export from SAP" CreateNewFile="False" DisplayName="Use Excel File Pairing" sap:VirtualizedContainerService.HintSize="570,1708" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[filePairing_InDir]">
+                      <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" sap2010:Annotation.AnnotationText="Pairing Park Monitoring to File Export from SAP" CreateNewFile="False" DisplayName="Use Excel File Pairing" sap:VirtualizedContainerService.HintSize="580,2578" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[filePairing]">
                         <ueab:ExcelApplicationCard.Body>
                           <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
                             <ActivityAction.Argument>
                               <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="ExcelPairing" />
                             </ActivityAction.Argument>
-                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="570,1611" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="580,2481" sap2010:WorkflowViewState.IdRef="Sequence_6">
                               <Sequence.Variables>
                                 <Variable x:TypeArguments="sd:DataTable" Name="rowFoundPairing" />
                                 <Variable x:TypeArguments="x:String" Name="target" />
@@ -310,7 +345,7 @@
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <Sequence DisplayName="Sequence - Get last row find number" sap:VirtualizedContainerService.HintSize="540,769" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                              <Sequence DisplayName="Sequence - Get last row find number" sap:VirtualizedContainerService.HintSize="550,985" sap2010:WorkflowViewState.IdRef="Sequence_11">
                                 <Sequence.Variables>
                                   <Variable x:TypeArguments="x:Int32" Name="currentRow" />
                                 </Sequence.Variables>
@@ -340,13 +375,13 @@
                                     </scg:Dictionary>
                                   </sap:WorkflowViewStateService.ViewState>
                                 </Assign>
-                                <ui:ForEach x:TypeArguments="x:Int32" CurrentIndex="{x:Null}" DisplayName="For Each currentNumber" sap:VirtualizedContainerService.HintSize="510,576" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[Enumerable.Range(1, 1000)]">
+                                <ui:ForEach x:TypeArguments="x:Int32" CurrentIndex="{x:Null}" DisplayName="For Each currentNumber" sap:VirtualizedContainerService.HintSize="510,792" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[Enumerable.Range(1, 1000)]">
                                   <ui:ForEach.Body>
                                     <ActivityAction x:TypeArguments="x:Int32">
                                       <ActivityAction.Argument>
                                         <DelegateInArgument x:TypeArguments="x:Int32" Name="currentNumber" />
                                       </ActivityAction.Argument>
-                                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="510,504" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="510,720" sap2010:WorkflowViewState.IdRef="Sequence_12">
                                         <Sequence.Variables>
                                           <Variable x:TypeArguments="x:String" Name="outputValue" />
                                         </Sequence.Variables>
@@ -356,10 +391,10 @@
                                             <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                           </scg:Dictionary>
                                         </sap:WorkflowViewStateService.ViewState>
-                                        <If Condition="[lastRowFind = 0 OrElse String.IsNullOrEmpty(lastRowFind.ToString())]" sap:VirtualizedContainerService.HintSize="480,48" sap2010:WorkflowViewState.IdRef="If_2">
+                                        <If Condition="[lastRowFind = 0 OrElse String.IsNullOrEmpty(lastRowFind.ToString())]" sap:VirtualizedContainerService.HintSize="480,264" sap2010:WorkflowViewState.IdRef="If_2">
                                           <sap:WorkflowViewStateService.ViewState>
                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                               <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                             </scg:Dictionary>
                                           </sap:WorkflowViewStateService.ViewState>
@@ -464,14 +499,31 @@
                                   </sap:WorkflowViewStateService.ViewState>
                                 </ui:ForEach>
                               </Sequence>
-                              <Sequence DisplayName="Sequence - Copy Paste Value" sap:VirtualizedContainerService.HintSize="540,746" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                              <Sequence DisplayName="Sequence - Copy Paste Value" sap:VirtualizedContainerService.HintSize="550,1016" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                                <Sequence.Variables>
+                                  <Variable x:TypeArguments="sd:DataTable" Name="dtA" />
+                                </Sequence.Variables>
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
-                                <Assign sap2010:Annotation.AnnotationText="LastRow variable must be increased by 1 because next row" sap:VirtualizedContainerService.HintSize="450,73" sap2010:WorkflowViewState.IdRef="Assign_12">
+                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;fileName_InDir: &quot; + fileName]">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </ui:LogMessage>
+                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;filePairing_InDir: &quot; + filePairing]">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </ui:LogMessage>
+                                <Assign sap2010:Annotation.AnnotationText="LastRow variable must be increased by 1 because next row" sap:VirtualizedContainerService.HintSize="520,73" sap2010:WorkflowViewState.IdRef="Assign_12">
                                   <Assign.To>
                                     <OutArgument x:TypeArguments="x:Int32">[LastRow]</OutArgument>
                                   </Assign.To>
@@ -485,23 +537,44 @@
                                     </scg:Dictionary>
                                   </sap:WorkflowViewStateService.ViewState>
                                 </Assign>
-                                <ueab:CopyPasteRangeX sap2010:Annotation.AnnotationText="Delivery Column" DestinationRange="[ExcelFileSource.SelectedSheet.Range(&quot;A&quot; + (lastRow).ToString)]" DisplayName="Copy/Paste Range" sap:VirtualizedContainerService.HintSize="450,73" sap2010:WorkflowViewState.IdRef="CopyPasteRangeX_1" PasteOptions="All" SourceRange="[ExcelPairing.SelectedSheet.Range(&quot;A&quot; &amp; lastRowFind.ToString() &amp; &quot;:A&quot; &amp; LastRowExcelPairing.ToString())]" Transpose="False">
+                                <ueab:CopyPasteRangeX sap2010:Annotation.AnnotationText="Delivery Column" DestinationRange="[ExcelFileSource.SelectedSheet.Range(&quot;A&quot; + (lastRow).ToString)]" DisplayName="Copy/Paste Range" sap:VirtualizedContainerService.HintSize="520,73" sap2010:WorkflowViewState.IdRef="CopyPasteRangeX_1" PasteOptions="All" SourceRange="[ExcelPairing.SelectedSheet.Range(&quot;A&quot; &amp; lastRowFind.ToString() &amp; &quot;:A&quot; &amp; LastRowExcelPairing.ToString())]" Transpose="False">
                                   <sap:WorkflowViewStateService.ViewState>
                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                       <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
                                     </scg:Dictionary>
                                   </sap:WorkflowViewStateService.ViewState>
                                 </ueab:CopyPasteRangeX>
-                                <ueab:WriteCellX Cell="[ExcelFileSource.SelectedSheet.Cell(&quot;B&quot; + (lastRow).ToString)]" DisplayName="Write Cell - B columns" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="WriteCellX_1" Value="[&quot;=VLOOKUP(A&quot; &amp; (lastRow).ToString &amp; &quot;, '[&quot; &amp; fileName_InDir &amp; &quot;]Sheet1'!A2:G&quot; &amp; LastRowExcelPairing.ToString &amp; &quot;,7,0)&quot;]" />
-                                <ueab:AutoFillX DisplayName="Auto Fill" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="AutoFillX_2" StartRange="[ExcelFileSource.SelectedSheet.Range(&quot;B&quot; + (lastRow).ToString)]" />
-                                <ueab:WriteCellX Cell="[ExcelFileSource.SelectedSheet.Cell(&quot;C&quot; + (lastRow).ToString)]" DisplayName="Write Cell - C" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[&quot;=VLOOKUP(A&quot; &amp; (lastRow).ToString &amp; &quot;, '[&quot; &amp; fileName_InDir &amp; &quot;]Sheet1'!A2:H&quot; &amp; LastRowExcelPairing.ToString &amp; &quot;,8,0)&quot;]" />
-                                <ueab:AutoFillX DisplayName="Auto Fill" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="AutoFillX_3" StartRange="[ExcelFileSource.SelectedSheet.Range(&quot;C&quot; + (lastRow).ToString)]" />
-                                <ueab:WriteCellX Cell="[ExcelFileSource.SelectedSheet.Cell(&quot;D&quot; + (lastRow).ToString)]" DisplayName="Write Cell - D" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="WriteCellX_3" Value="[&quot;=VLOOKUP(A&quot; &amp; (lastRow).ToString &amp; &quot;, '[&quot; &amp; fileName_InDir &amp; &quot;]Sheet1'!A2:I&quot; &amp; LastRowExcelPairing.ToString &amp; &quot;,9,0)&quot;]" />
-                                <ueab:AutoFillX DisplayName="Auto Fill" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="AutoFillX_4" StartRange="[ExcelFileSource.SelectedSheet.Range(&quot;D&quot; + (lastRow).ToString)]" />
-                                <ueab:WriteCellX Cell="[ExcelFileSource.SelectedSheet.Cell(&quot;E&quot; + (lastRow).ToString)]" DisplayName="Write Cell - E" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="WriteCellX_4" Value="[&quot;=VLOOKUP(A&quot; &amp; (lastRow).ToString &amp; &quot;, '[&quot; &amp; fileName_InDir &amp; &quot;]Sheet1'!A2:J&quot; &amp; LastRowExcelPairing.ToString &amp; &quot;,10,0)&quot;]" />
-                                <ueab:AutoFillX DisplayName="Auto Fill" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="AutoFillX_5" StartRange="[ExcelFileSource.SelectedSheet.Range(&quot;E&quot; + (lastRow).ToString)]" />
-                                <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="MessageBox_6" Text="[&quot;success formula&quot;]" />
-                                <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,96" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+                                <Sequence DisplayName="Sequence - Remove duplicates" sap:VirtualizedContainerService.HintSize="520,174" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <ueab:InvokeVBAX Result="{x:Null}" CodeFilePath="D:\RPA\Accounting\Park Invoice AP\dist\removeDup.vbs" DisplayName="Invoke VBA" EntryMethodName="RemoveDupRange" sap:VirtualizedContainerService.HintSize="490,102" sap2010:WorkflowViewState.IdRef="InvokeVBAX_1" Workbook="[ExcelPairing]">
+                                    <ueab:InvokeVBAX.Body>
+                                      <ActivityAction>
+                                        <Sequence DisplayName="Do" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ueab:InvokeVBAArgumentX ArgumentValue="[Cint(lastRow)]" DisplayName="VBA Argument" sap:VirtualizedContainerService.HintSize="450,34" sap2010:WorkflowViewState.IdRef="InvokeVBAArgumentX_3" />
+                                        </Sequence>
+                                      </ActivityAction>
+                                    </ueab:InvokeVBAX.Body>
+                                  </ueab:InvokeVBAX>
+                                </Sequence>
+                                <ueab:WriteCellX Cell="[ExcelFileSource.SelectedSheet.Cell(&quot;B&quot; + (lastRow).ToString)]" DisplayName="Write Cell - B columns" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="WriteCellX_1" Value="[&quot;=VLOOKUP(A&quot; &amp; (lastRow).ToString &amp; &quot;, '[&quot; &amp; fileName &amp; &quot;]Sheet1'!A2:G&quot; &amp; LastRowExcelPairing.ToString &amp; &quot;,7,0)&quot;]" />
+                                <ueab:AutoFillX DisplayName="Auto Fill" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="AutoFillX_2" StartRange="[ExcelFileSource.SelectedSheet.Range(&quot;B&quot; + (lastRow).ToString)]" />
+                                <ueab:WriteCellX Cell="[ExcelFileSource.SelectedSheet.Cell(&quot;C&quot; + (lastRow).ToString)]" DisplayName="Write Cell - C" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[&quot;=VLOOKUP(A&quot; &amp; (lastRow).ToString &amp; &quot;, '[&quot; &amp; fileName &amp; &quot;]Sheet1'!A2:H&quot; &amp; LastRowExcelPairing.ToString &amp; &quot;,8,0)&quot;]" />
+                                <ueab:AutoFillX DisplayName="Auto Fill" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="AutoFillX_3" StartRange="[ExcelFileSource.SelectedSheet.Range(&quot;C&quot; + (lastRow).ToString)]" />
+                                <ueab:WriteCellX Cell="[ExcelFileSource.SelectedSheet.Cell(&quot;D&quot; + (lastRow).ToString)]" DisplayName="Write Cell - D" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="WriteCellX_3" Value="[&quot;=VLOOKUP(A&quot; &amp; (lastRow).ToString &amp; &quot;, '[&quot; &amp; fileName &amp; &quot;]Sheet1'!A2:I&quot; &amp; LastRowExcelPairing.ToString &amp; &quot;,9,0)&quot;]" />
+                                <ueab:AutoFillX DisplayName="Auto Fill" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="AutoFillX_4" StartRange="[ExcelFileSource.SelectedSheet.Range(&quot;D&quot; + (lastRow).ToString)]" />
+                                <ueab:WriteCellX Cell="[ExcelFileSource.SelectedSheet.Cell(&quot;E&quot; + (lastRow).ToString)]" DisplayName="Write Cell - E" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="WriteCellX_4" Value="[&quot;=VLOOKUP(A&quot; &amp; (lastRow).ToString &amp; &quot;, '[&quot; &amp; fileName &amp; &quot;]Sheet1'!A2:J&quot; &amp; LastRowExcelPairing.ToString &amp; &quot;,10,0)&quot;]" />
+                                <ueab:AutoFillX DisplayName="Auto Fill" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="AutoFillX_5" StartRange="[ExcelFileSource.SelectedSheet.Range(&quot;E&quot; + (lastRow).ToString)]" />
+                                <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:01" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="520,48" sap2010:WorkflowViewState.IdRef="MessageBox_6" Text="[&quot;success formula&quot;]" />
+                                <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="520,96" sap2010:WorkflowViewState.IdRef="CommentOut_2">
                                   <ui:CommentOut.Body>
                                     <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,24" sap2010:WorkflowViewState.IdRef="Sequence_18">
                                       <sap:WorkflowViewStateService.ViewState>
@@ -527,7 +600,7 @@
                                   </sap:WorkflowViewStateService.ViewState>
                                 </ui:CommentOut>
                               </Sequence>
-                              <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="540,48" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                              <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="550,432" sap2010:WorkflowViewState.IdRef="CommentOut_1">
                                 <ui:CommentOut.Body>
                                   <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="510,360" sap2010:WorkflowViewState.IdRef="Sequence_10">
                                     <sap:WorkflowViewStateService.ViewState>
@@ -637,7 +710,7 @@
                                 </ui:CommentOut.Body>
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
@@ -671,7 +744,7 @@
         </sap:WorkflowViewStateService.ViewState>
       </ueab:ExcelProcessScopeX>
     </Sequence>
-    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="480,48" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;PairingExcel: completed &quot; + fileName]">
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="670,48" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;PairingExcel: completed &quot; + fileName]">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
