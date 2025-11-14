@@ -131,7 +131,7 @@
       <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="InputInvoiceToCompanyCode" sap:VirtualizedContainerService.HintSize="1012,5822" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="InputInvoiceToCompanyCode" sap:VirtualizedContainerService.HintSize="1012,5931" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="folderPathExtracted" />
       <Variable x:TypeArguments="x:String" Name="supplierName" />
@@ -166,7 +166,7 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Assign sap:VirtualizedContainerService.HintSize="720,48" sap2010:WorkflowViewState.IdRef="Assign_1">
+    <Assign sap2010:Annotation.AnnotationText="e,c: &quot;D:\RPA\Accounting\Park Invoice AP\Output\ATI\ATI 20251113.XLSX&quot;" sap:VirtualizedContainerService.HintSize="720,90" sap2010:WorkflowViewState.IdRef="Assign_1">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">[folderPathExtracted]</OutArgument>
       </Assign.To>
@@ -176,10 +176,11 @@
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </Assign>
-    <Assign sap:VirtualizedContainerService.HintSize="720,48" sap2010:WorkflowViewState.IdRef="Assign_13">
+    <Assign sap2010:Annotation.AnnotationText="e, c: D:\RPA\Accounting\Park Invoice AP\Input\ARTRON\dist\invoice_extracted.xlsx" sap:VirtualizedContainerService.HintSize="720,90" sap2010:WorkflowViewState.IdRef="Assign_13">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">[folderPathExtractedOCR]</OutArgument>
       </Assign.To>
@@ -189,10 +190,11 @@
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </Assign>
-    <Assign sap:VirtualizedContainerService.HintSize="720,48" sap2010:WorkflowViewState.IdRef="Assign_2">
+    <Assign sap2010:Annotation.AnnotationText="ASUS, ATI, ARTRON" sap:VirtualizedContainerService.HintSize="720,73" sap2010:WorkflowViewState.IdRef="Assign_2">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">[supplierName]</OutArgument>
       </Assign.To>
@@ -202,6 +204,7 @@
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </Assign>
