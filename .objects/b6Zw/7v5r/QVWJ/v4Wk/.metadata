@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Entry 2500001888 does n…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "v4WkTxNg8USVc3RC70b9RA",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/v4WkTxNg8USVc3RC70b9RA",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/QVWJOmoPDEG8honE2CQCbQ",
+  "Created": "2025-12-02T08:10:09.2112Z",
+  "Updated": "2025-12-02T08:10:09.2112Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

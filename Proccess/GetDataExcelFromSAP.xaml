@@ -160,22 +160,27 @@
       <AssemblyReference>System.Collections.Specialized</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="GetDataFromExcelCustomer" sap:VirtualizedContainerService.HintSize="1012,2863" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="GetDataFromExcelCustomer" sap:VirtualizedContainerService.HintSize="1016,792" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="locationCache" />
+      <Variable x:TypeArguments="x:Int32" Name="lastRowIndexHistory" />
+      <Variable x:TypeArguments="x:String" Name="ProjectName" />
+      <Variable x:TypeArguments="x:String" Name="FolderLocalHistory" />
+      <Variable x:TypeArguments="x:String" Name="errorMessage" />
     </Sequence.Variables>
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="630,2839" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="480,768" sap2010:WorkflowViewState.IdRef="TryCatch_1">
       <TryCatch.Variables>
         <Variable x:TypeArguments="x:String" Name="FolderLocalOutput" />
       </TryCatch.Variables>
       <TryCatch.Try>
-        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="630,2513" sap2010:WorkflowViewState.IdRef="Sequence_2">
+        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="480,394" sap2010:WorkflowViewState.IdRef="Sequence_2">
           <Sequence.Variables>
+            <Variable x:TypeArguments="x:String" Name="excelApp" />
             <Variable x:TypeArguments="x:String" Name="fileConfig" />
             <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="config" />
             <Variable x:TypeArguments="x:String" Name="FolderLocalOutput" />
@@ -186,7 +191,7 @@
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" sap2010:Annotation.AnnotationText="Retrieve location data form config_path.xlsx and ENV" DisplayName="getEnvirontmentConfig - Invoke Workflow File (Helpers\getEnvirontmentConfig.xaml)" sap:VirtualizedContainerService.HintSize="600,53" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Helpers\getEnvirontmentConfig.xaml">
+          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" sap2010:Annotation.AnnotationText="Retrieve location data form config_path.xlsx and ENV" DisplayName="getEnvirontmentConfig - Invoke Workflow File (Helpers\getEnvirontmentConfig.xaml)" sap:VirtualizedContainerService.HintSize="450,53" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Helpers\getEnvirontmentConfig.xaml">
             <ui:InvokeWorkflowFile.Arguments>
               <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" x:Key="out_Env">[config]</OutArgument>
             </ui:InvokeWorkflowFile.Arguments>
@@ -197,7 +202,7 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </ui:InvokeWorkflowFile>
-          <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="600,48" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
+          <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
             <ui:MultipleAssign.AssignOperations>
               <scg:List x:TypeArguments="ui:AssignOperation" Capacity="8">
                 <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_4">
@@ -240,6 +245,22 @@
                     <InArgument x:TypeArguments="x:String">D:\RPA\Accounting\Park Invoice AP\dist\cache\cache.txt</InArgument>
                   </ui:AssignOperation.Value>
                 </ui:AssignOperation>
+                <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_20">
+                  <ui:AssignOperation.To>
+                    <OutArgument x:TypeArguments="x:String">[FolderLocalHistory]</OutArgument>
+                  </ui:AssignOperation.To>
+                  <ui:AssignOperation.Value>
+                    <InArgument x:TypeArguments="x:String">[config("fileHistory")]</InArgument>
+                  </ui:AssignOperation.Value>
+                </ui:AssignOperation>
+                <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_21">
+                  <ui:AssignOperation.To>
+                    <OutArgument x:TypeArguments="x:String">[ProjectName]</OutArgument>
+                  </ui:AssignOperation.To>
+                  <ui:AssignOperation.Value>
+                    <InArgument x:TypeArguments="x:String">[config("projectName")]</InArgument>
+                  </ui:AssignOperation.Value>
+                </ui:AssignOperation>
               </scg:List>
             </ui:MultipleAssign.AssignOperations>
             <sap:WorkflowViewStateService.ViewState>
@@ -249,7 +270,27 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </ui:MultipleAssign>
-          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" sap2010:Annotation.AnnotationText="Start SAP to get EXCEL" DisplayName="StartSAP - Invoke Workflow File (Proccess\StartSAP.xaml)" sap:VirtualizedContainerService.HintSize="600,53" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_15" UnSafe="False" WorkflowFileName="Proccess\StartSAP.xaml">
+          <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process - SAP" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="KillProcess_1" ProcessName="saplogon">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:KillProcess>
+          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="LogHistoryExcel - Invoke Workflow File (Helpers\LogHistoryExcel.xaml)" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_20" UnSafe="False" WorkflowFileName="Helpers\LogHistoryExcel.xaml">
+            <ui:InvokeWorkflowFile.Arguments>
+              <InArgument x:TypeArguments="x:String" x:Key="TemplateFile_In" />
+              <InArgument x:TypeArguments="x:String" x:Key="FolderLocalHistory_In">[FolderLocalHistory]</InArgument>
+              <InArgument x:TypeArguments="x:String" x:Key="ProjectName_In">[ProjectName]</InArgument>
+              <OutArgument x:TypeArguments="x:Int32" x:Key="lastRowIndexHistory_Out">[lastRowIndexHistory]</OutArgument>
+            </ui:InvokeWorkflowFile.Arguments>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:InvokeWorkflowFile>
+          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" sap2010:Annotation.AnnotationText="Start SAP to get EXCEL" DisplayName="StartSAP - Invoke Workflow File (Proccess\StartSAP.xaml)" sap:VirtualizedContainerService.HintSize="450,53" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_15" UnSafe="False" WorkflowFileName="Proccess\StartSAP.xaml">
             <ui:InvokeWorkflowFile.Arguments>
               <InArgument x:TypeArguments="x:String" x:Key="transactionCode">vl06I</InArgument>
               <InArgument x:TypeArguments="x:String" x:Key="environtment">[env]</InArgument>
@@ -262,20 +303,20 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </ui:InvokeWorkflowFile>
-          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="600,48" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;SAP Show&quot;]">
+          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;SAP Show&quot;]">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </ui:LogMessage>
-          <Sequence DisplayName="Try access SAP Inbound Delivery Monitor" sap:VirtualizedContainerService.HintSize="600,2263" sap2010:WorkflowViewState.IdRef="Sequence_50">
+          <Sequence DisplayName="Try access SAP Inbound Delivery Monitor" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Sequence_50">
             <Sequence.Variables>
               <Variable x:TypeArguments="x:Boolean" Name="conditionTrue" />
             </Sequence.Variables>
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
@@ -431,7 +472,7 @@
               </sap:WorkflowViewStateService.ViewState>
             </uix:NApplicationCard>
             <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:01" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="MessageBox_4" Text="[&quot;List of Inbound Deliveries show&quot;]" />
-            <Sequence DisplayName="Sequence - Get the supplier List and Export" sap:VirtualizedContainerService.HintSize="570,1513" sap2010:WorkflowViewState.IdRef="Sequence_106">
+            <Sequence DisplayName="Sequence - Get the supplier List and Export" sap:VirtualizedContainerService.HintSize="570,1777" sap2010:WorkflowViewState.IdRef="Sequence_106">
               <Sequence.Variables>
                 <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="supplierRows" />
                 <Variable x:TypeArguments="sd:DataTable" Name="configTable" />
@@ -501,13 +542,13 @@
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
               </ui:WriteTextFile>
-              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[configTable]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="540,648" sap2010:WorkflowViewState.IdRef="ForEachRow_2">
+              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[configTable]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="540,816" sap2010:WorkflowViewState.IdRef="ForEachRow_2">
                 <ui:ForEachRow.Body>
                   <ActivityAction x:TypeArguments="sd:DataRow">
                     <ActivityAction.Argument>
                       <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
                     </ActivityAction.Argument>
-                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="540,576" sap2010:WorkflowViewState.IdRef="Sequence_137">
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="540,744" sap2010:WorkflowViewState.IdRef="Sequence_137">
                       <Sequence.Variables>
                         <Variable x:TypeArguments="x:String" Name="value" />
                         <Variable x:TypeArguments="x:String" Name="key" />
@@ -540,7 +581,7 @@
                           </scg:List>
                         </ui:MultipleAssign.AssignOperations>
                       </ui:MultipleAssign>
-                      <Sequence DisplayName="Sequence - Try separated the func" sap:VirtualizedContainerService.HintSize="510,432" sap2010:WorkflowViewState.IdRef="Sequence_141">
+                      <Sequence DisplayName="Sequence - Try separated the func" sap:VirtualizedContainerService.HintSize="510,600" sap2010:WorkflowViewState.IdRef="Sequence_141">
                         <Sequence.Variables>
                           <Variable x:TypeArguments="x:String" Name="filePairing_In" />
                           <Variable x:TypeArguments="x:String" Name="fileSource_In" />
@@ -565,14 +606,14 @@
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
                         </ui:InvokeWorkflowFile>
-                        <Sequence DisplayName="Get the input and config for pairing excel" sap:VirtualizedContainerService.HintSize="480,48" sap2010:WorkflowViewState.IdRef="Sequence_146">
+                        <Sequence DisplayName="Get the input and config for pairing excel" sap:VirtualizedContainerService.HintSize="480,216" sap2010:WorkflowViewState.IdRef="Sequence_146">
                           <Sequence.Variables>
                             <Variable x:TypeArguments="x:String" Name="filePairing_Conf" />
                             <Variable x:TypeArguments="x:String" Name="fileSource_Conf" />
                           </Sequence.Variables>
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                               <x:Boolean x:Key="IsPinned">False</x:Boolean>
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
@@ -603,7 +644,7 @@
                               <OutArgument x:TypeArguments="x:String">[filePairing_In]</OutArgument>
                             </Assign.To>
                             <Assign.Value>
-                              <InArgument x:TypeArguments="x:String">[System.IO.Directory.GetFiles(filePairing_Conf, "*" + key + "*.xlsx")(0)]</InArgument>
+                              <InArgument x:TypeArguments="x:String">[FolderLocalOutput &amp; "\" &amp; key &amp; "\" &amp; key &amp; " " &amp; Now.ToString("yyyyMMdd") &amp; ".XLSX"]</InArgument>
                             </Assign.Value>
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -665,7 +706,7 @@
                             <Assign.Value>
                               <InArgument x:TypeArguments="x:String" xml:space="preserve">["{""file_source"":""" &amp; fileSource_In.Replace("\","\\") &amp;
 """,""key"":""" &amp; key &amp;
-""",""output_invoice"":""" &amp; (FolderLocalOutput &amp; "\" &amp; key &amp; "\dist\invoice_extracted.xlsx").Replace("\","\\") &amp;
+""",""output_invoice"":""" &amp; (FolderLocalInput &amp; "\" &amp; key &amp; "\dist\invoice_extracted.xlsx").Replace("\","\\") &amp;
 """,""file_pairing"":""" &amp; filePairing_In.Replace("\","\\") &amp;
 """,""env"":""" &amp; env &amp; """}"]</InArgument>
                             </Assign.Value>
@@ -695,7 +736,7 @@
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
               </ui:ForEachRow>
-              <Sequence DisplayName="Sequence - " sap:VirtualizedContainerService.HintSize="540,457" sap2010:WorkflowViewState.IdRef="Sequence_148">
+              <Sequence DisplayName="Sequence - " sap:VirtualizedContainerService.HintSize="540,553" sap2010:WorkflowViewState.IdRef="Sequence_148">
                 <Sequence.Variables>
                   <Variable x:TypeArguments="x:String" Name="variable1" />
                   <Variable x:TypeArguments="x:String" Name="Line" />
@@ -728,13 +769,13 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </Assign>
-                <ui:ForEach x:TypeArguments="x:String" CurrentIndex="{x:Null}" DisplayName="For Each currentText" sap:VirtualizedContainerService.HintSize="480,289" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[arrLines]">
+                <ui:ForEach x:TypeArguments="x:String" CurrentIndex="{x:Null}" DisplayName="For Each currentText" sap:VirtualizedContainerService.HintSize="480,385" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[arrLines]">
                   <ui:ForEach.Body>
                     <ActivityAction x:TypeArguments="x:String">
                       <ActivityAction.Argument>
                         <DelegateInArgument x:TypeArguments="x:String" Name="currentText" />
                       </ActivityAction.Argument>
-                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="480,217" sap2010:WorkflowViewState.IdRef="Sequence_149">
+                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="480,313" sap2010:WorkflowViewState.IdRef="Sequence_149">
                         <Sequence.Variables>
                           <Variable x:TypeArguments="scg:IEnumerable(x:String)" Name="parts" />
                         </Sequence.Variables>
@@ -750,13 +791,27 @@
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
                         </ui:DeserializeJson>
-                        <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="MessageBox_5" Text="[jsonObj(&quot;key&quot;).ToString()]" />
+                        <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:01" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="MessageBox_5" Text="[jsonObj(&quot;key&quot;).ToString()]" />
+                        <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="KillProcess_2" ProcessName="excel">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:KillProcess>
+                        <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process - SAP" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="KillProcess_3" ProcessName="saplogon">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:KillProcess>
                         <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" sap2010:Annotation.AnnotationText="Input Company Code" DisplayName="InputInvoiceToCompanyCode - Invoke Workflow File (Proccess\InputInvoiceToCompanyCode.xaml)" sap:VirtualizedContainerService.HintSize="450,73" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_18" UnSafe="False" WorkflowFileName="Proccess\InputInvoiceToCompanyCode.xaml">
                           <ui:InvokeWorkflowFile.Arguments>
                             <InArgument x:TypeArguments="x:String" x:Key="targetCopyFolder_In">[jsonObj("file_source").ToString]</InArgument>
                             <InArgument x:TypeArguments="x:String" x:Key="supplierName_In">[jsonObj("key").ToString]</InArgument>
                             <InArgument x:TypeArguments="x:String" x:Key="folderPathExtractedOCR_In">[jsonObj("output_invoice").ToString]</InArgument>
-                            <InArgument x:TypeArguments="x:String" x:Key="folderPathExtracted_In">[jsonObj("file_pairing").ToString]</InArgument>
+                            <InArgument x:TypeArguments="x:String" x:Key="folderPathExtracted_In">[jsonObj("file_source").ToString]</InArgument>
                             <InArgument x:TypeArguments="x:String" x:Key="env_In">[jsonObj("env").ToString]</InArgument>
                           </ui:InvokeWorkflowFile.Arguments>
                           <sap:WorkflowViewStateService.ViewState>
@@ -781,12 +836,25 @@
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="480,144" sap2010:WorkflowViewState.IdRef="Sequence_3">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
+              <Assign sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Assign_10">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="x:String">[errorMessage]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="x:String">[exception.Message]</InArgument>
+                </Assign.Value>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </Assign>
               <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="Error" Message="[exception]">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -800,11 +868,27 @@
       </TryCatch.Catches>
       <TryCatch.Finally>
         <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_4">
+          <Sequence.Variables>
+            <Variable x:TypeArguments="x:String" Name="variable2" />
+          </Sequence.Variables>
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
+          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="FinallyHelper - Invoke Workflow File (Helpers\FinallyHelper.xaml)" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_19" UnSafe="False" WorkflowFileName="Helpers\FinallyHelper.xaml">
+            <ui:InvokeWorkflowFile.Arguments>
+              <InArgument x:TypeArguments="x:Int32" x:Key="lastRowIndexHistory_In">[lastRowIndexHistory]</InArgument>
+              <InArgument x:TypeArguments="x:String" x:Key="FolderLocalHistory_In">[FolderLocalHistory]</InArgument>
+              <InArgument x:TypeArguments="x:String" x:Key="ProjectName_In">[ProjectName]</InArgument>
+              <InArgument x:TypeArguments="x:String" x:Key="errorMessage_In">[errorMessage]</InArgument>
+            </ui:InvokeWorkflowFile.Arguments>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:InvokeWorkflowFile>
         </Sequence>
       </TryCatch.Finally>
     </TryCatch>

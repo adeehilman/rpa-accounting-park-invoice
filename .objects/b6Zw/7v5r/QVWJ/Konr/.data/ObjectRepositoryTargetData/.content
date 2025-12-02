@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MMasi6N4QkWcOJ6zyvsKAg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="39, 173, 156, 30" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap colTooltip='Purchasing Document' id='usr/subMSEL:SAPLMR1M:6221/tblSAPLMR1MTC_MSEL_BEST' tableRow='0' /&gt;" Guid="5ddb0667-8101-4764-b483-a72dd2a5c793" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Reference to Purchase Orders' idx='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d4e12ee6aa6cedc64a37418b8b744790.png" xmlns="">02m2G6AyPpkGEgy_eIaNAAQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

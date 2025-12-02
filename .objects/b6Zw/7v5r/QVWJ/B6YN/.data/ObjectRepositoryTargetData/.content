@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FogCOLx3tEmRuI7-TjP2jg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="75, 180, 690, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr' /&gt;&lt;sap text='Quantity invoiced greater than goods receipt quantity. Invoice can&amp;apos;t' type='GuiLabel' /&gt;" Guid="01376d4a-1e27-4acf-a283-bb8706ffb66d" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Verification log - invoice  / 2025' idx='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b7e9ad3a3a72c9de633e9d3c73378da2.png" xmlns="">0-Gh0A-6AYEOH4dcTfM8YRg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Quantity invoiced great…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "B6YNQOeEjU6WgtgVni2apA",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/B6YNQOeEjU6WgtgVni2apA",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/QVWJOmoPDEG8honE2CQCbQ",
+  "Created": "2025-11-20T04:30:58.0870908Z",
+  "Updated": "2025-11-20T04:30:58.0870908Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -107,15 +107,15 @@
       <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="StartSAP" sap:VirtualizedContainerService.HintSize="987,1214" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="StartSAP" sap:VirtualizedContainerService.HintSize="1016,1454" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="540,1190" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="600,1430" sap2010:WorkflowViewState.IdRef="TryCatch_1">
       <TryCatch.Try>
-        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="540,864" sap2010:WorkflowViewState.IdRef="Sequence_2">
+        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="600,1104" sap2010:WorkflowViewState.IdRef="Sequence_2">
           <Sequence.Variables>
             <Variable x:TypeArguments="x:String" Name="CredUserSAP" />
             <Variable x:TypeArguments="ss:SecureString" Name="CredPassSAP" />
@@ -126,14 +126,28 @@
               <x:Boolean x:Key="IsPinned">False</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process - SAP" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="KillProcess_1" ProcessName="saplogon">
+          <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process - SAP" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="KillProcess_1" ProcessName="saplogon">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </ui:KillProcess>
-          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Start SAP&quot;]">
+          <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process - SAP" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="KillProcess_2" ProcessName="saplogon">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:KillProcess>
+          <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process - SAP" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="KillProcess_3" ProcessName="saplogon">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:KillProcess>
+          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Start SAP&quot;]">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -141,7 +155,7 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </ui:LogMessage>
-          <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SAP_Accounting-Export_Invoice" CacheStrategy="None" DisplayName="Get Credential - SAP" FolderPath="Shared/Accounting" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[CredPassSAP]" Username="[CredUserSAP]">
+          <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SAP_Accounting-Export_Invoice" CacheStrategy="None" DisplayName="Get Credential - SAP" FolderPath="Shared/Accounting" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[CredPassSAP]" Username="[CredUserSAP]">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -149,20 +163,20 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </ui:GetRobotCredential>
-          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="SAP Logon 760" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="510,456" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" OpenMode="Always" ScopeGuid="91a1e899-8e49-4696-958e-a008841a48e0" Version="V2">
+          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="SAP Logon 760" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="570,600" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" OpenMode="Always" ScopeGuid="91a1e899-8e49-4696-958e-a008841a48e0" Version="V2">
             <uix:NApplicationCard.Body>
               <ActivityAction x:TypeArguments="x:Object">
                 <ActivityAction.Argument>
                   <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                 </ActivityAction.Argument>
-                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="510,408" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="570,552" sap2010:WorkflowViewState.IdRef="Sequence_10">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       <x:Boolean x:Key="IsPinned">False</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <If Condition="[environtment = &quot;prod&quot;]" DisplayName="If environtment matching" sap:VirtualizedContainerService.HintSize="480,360" sap2010:WorkflowViewState.IdRef="If_1">
+                  <If Condition="[environtment = &quot;prod&quot;]" DisplayName="If environtment matching" sap:VirtualizedContainerService.HintSize="540,504" sap2010:WorkflowViewState.IdRef="If_1">
                     <If.Then>
                       <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="480,144" sap2010:WorkflowViewState.IdRef="Sequence_13">
                         <sap:WorkflowViewStateService.ViewState>
@@ -236,22 +250,22 @@
                       </Sequence>
                     </If.Then>
                     <If.Else>
-                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="480,144" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="540,288" sap2010:WorkflowViewState.IdRef="Sequence_14">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <uix:NSAPLogon AttachMode="ByInstance" DisplayName="SAP Logon - 210" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="450,96" sap2010:WorkflowViewState.IdRef="NSAPLogon_5" ScopeGuid="eb47b4b3-d90e-48f9-96b5-053f65bbd4f8" Version="V2">
+                        <uix:NSAPLogon AttachMode="ByInstance" DisplayName="SAP Logon - 210" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="510,240" sap2010:WorkflowViewState.IdRef="NSAPLogon_5" ScopeGuid="eb47b4b3-d90e-48f9-96b5-053f65bbd4f8" Version="V2">
                           <uix:NSAPLogon.Body>
                             <ActivityAction x:TypeArguments="x:Object">
                               <ActivityAction.Argument>
                                 <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                               </ActivityAction.Argument>
-                              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,24" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="510,168" sap2010:WorkflowViewState.IdRef="Sequence_16">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
@@ -262,7 +276,7 @@
                                       <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                     </scg:Dictionary>
                                   </sap:WorkflowViewStateService.ViewState>
-                                  <ucas:Login SecurePassword="{x:Null}" Window="{x:Null}" Client="210" DisplayName="SAP Login 'saplogon.exe  SAP'- 210" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Login_3" IsSecure="False" Language="EN" MultiLogonOptionToChoose="Multiple" Password="DOTrpa12345" Timeout="5000" Username="DOT_RPATEST">
+                                  <ucas:Login SecurePassword="{x:Null}" Window="{x:Null}" Client="210" DisplayName="SAP Login 'saplogon.exe  SAP'- 210" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Login_3" IsSecure="False" Language="EN" MultiLogonOptionToChoose="Multiple" Password="DOTrpa12345" Timeout="100000" Username="DOT_RPATEST">
                                     <ucas:Login.Target>
                                       <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="8b177862-a8cd-469d-9ee4-fe3209e37cc3" InformativeScreenshot="e51974e8642e9235060744cc8933f26d">
                                         <ui:Target.TimeoutMS>
@@ -328,14 +342,14 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </uix:NApplicationCard>
-          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;SAP Environtment: &quot; + environtment]">
+          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="570,48" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;SAP Environtment: &quot; + environtment]">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
           </ui:LogMessage>
-          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Application: SAP Easy Access  -  User Menu for DOT RPA TESTING" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="510,168" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" OpenMode="Never" ScopeGuid="f7eb7085-92eb-4cd6-8ab2-8a54b6ac77a6" Version="V2" WindowResize="Maximize">
+          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Application: SAP Easy Access  -  User Menu for DOT RPA TESTING" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="570,168" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" OpenMode="Never" ScopeGuid="f7eb7085-92eb-4cd6-8ab2-8a54b6ac77a6" Version="V2" WindowResize="Maximize">
             <uix:NApplicationCard.Body>
               <ActivityAction x:TypeArguments="x:Object">
                 <ActivityAction.Argument>

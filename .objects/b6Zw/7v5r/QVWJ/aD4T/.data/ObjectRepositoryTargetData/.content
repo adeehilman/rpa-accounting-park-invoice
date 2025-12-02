@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vz1Jn5ImXkaM7E_dKkEsAg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 0, 813, 343" ElementVisibilityArgument="Interactive" Guid="faf05388-c781-408e-93ec-102216223a49" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Error' idx='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0ca35d6bfe37e6cf566e2d91b1787593.png" xmlns="">0cJT-S0fCJ0ieZjOPSjVbfg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
