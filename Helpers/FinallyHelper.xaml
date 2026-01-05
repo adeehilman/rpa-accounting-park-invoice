@@ -118,7 +118,7 @@
       <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="FinallyHelper" sap:VirtualizedContainerService.HintSize="822,1080" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="FinallyHelper" sap:VirtualizedContainerService.HintSize="837,1080" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="errorMessage" />
       <Variable x:TypeArguments="x:String" Name="ProjectName" />
@@ -342,7 +342,7 @@
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" CreateNewFile="False" DisplayName="Use Excel File - History" sap:VirtualizedContainerService.HintSize="480,216" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[folderLocalHistory + &quot;\History_Penyesuaian_SPPB_PPFTZ_Customer &quot; + System.DateTime.Now.ToString(&quot;dd-MM-yyyy&quot;) + &quot;.xlsx&quot;]">
+                    <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" CreateNewFile="False" DisplayName="Use Excel File - History" sap:VirtualizedContainerService.HintSize="480,216" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[folderLocalHistory + &quot;\&quot;+ ProjectName_In +&quot; &quot; + System.DateTime.Now.ToString(&quot;dd-MM-yyyy&quot;) + &quot;.xlsx&quot;]">
                       <ueab:ExcelApplicationCard.Body>
                         <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
                           <ActivityAction.Argument>

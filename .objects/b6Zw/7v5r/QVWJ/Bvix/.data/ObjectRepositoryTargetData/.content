@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="e657gWLllEuwoij86xcG9g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 0, 900, 508" ElementType="Toolbar" ElementVisibilityArgument="Interactive" Guid="3145734d-1ecb-4b10-ae8b-a53ab9c59bb9" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Reference to Purchase Orders' idx='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b0e8a0791450c0673814437732ad467c.png" xmlns="">0wbwmNmnQDkqOEAgBI7yeOQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

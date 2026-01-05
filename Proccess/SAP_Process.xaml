@@ -119,41 +119,41 @@
       <AssemblyReference>System.Linq.Expressions</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="SAP_Process" sap:VirtualizedContainerService.HintSize="816,2768" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="SAP_Process" sap:VirtualizedContainerService.HintSize="621.6,2936" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:01" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="600,48" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[value]" />
-    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="600,48" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;SAP_Process: process &quot; + key]">
+    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:01" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="601.6,48" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[value]" />
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="601.6,48" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;SAP_Process: process &quot; + key]">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ui:LogMessage>
-    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="List of Inbound Deliveries" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="600,1496" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Version="V2">
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="List of Inbound Deliveries" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="601.6,1664" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="600,1448" sap2010:WorkflowViewState.IdRef="Sequence_20">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="601.6,1592" sap2010:WorkflowViewState.IdRef="Sequence_20">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <Sequence DisplayName="Protection sap switching tab" sap:VirtualizedContainerService.HintSize="570,240" sap2010:WorkflowViewState.IdRef="Sequence_12">
+            <Sequence DisplayName="Protection sap switching tab" sap:VirtualizedContainerService.HintSize="571.2,216" sap2010:WorkflowViewState.IdRef="Sequence_12">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <ui:WindowScope ApplicationWindow="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" Window="{x:Null}" DisplayName="Attach Window 'saplogon.exe SAP'" sap:VirtualizedContainerService.HintSize="480,168" sap2010:WorkflowViewState.IdRef="WindowScope_2" InformativeScreenshot="79c5d837cd777881d3cf8b101d3f11c2" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 760' /&gt;">
+              <ui:WindowScope ApplicationWindow="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" Window="{x:Null}" DisplayName="Attach Window 'saplogon.exe SAP'" sap:VirtualizedContainerService.HintSize="480,144" sap2010:WorkflowViewState.IdRef="WindowScope_2" InformativeScreenshot="79c5d837cd777881d3cf8b101d3f11c2" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 760' /&gt;">
                 <ui:WindowScope.Body>
                   <ActivityAction x:TypeArguments="x:Object">
                     <ActivityAction.Argument>
@@ -166,7 +166,7 @@
                           <x:Boolean x:Key="IsPinned">False</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <ui:HideWindow Window="{x:Null}" DisplayName="Hide Window" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="HideWindow_2" />
+                      <ui:HideWindow Window="{x:Null}" DisplayName="Hide Window" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="HideWindow_2" />
                     </Sequence>
                   </ActivityAction>
                 </ui:WindowScope.Body>
@@ -178,7 +178,7 @@
                 </sap:WorkflowViewStateService.ViewState>
               </ui:WindowScope>
             </Sequence>
-            <Sequence sap2010:Annotation.AnnotationText="Get supplier list form excel such as ATRON, ATI, ASUS" DisplayName="Sequence - Input the value" sap:VirtualizedContainerService.HintSize="570,1160" sap2010:WorkflowViewState.IdRef="Sequence_19">
+            <Sequence sap2010:Annotation.AnnotationText="Get supplier list form excel such as ATRON, ATI, ASUS" DisplayName="Sequence - Input the value" sap:VirtualizedContainerService.HintSize="571.2,1328" sap2010:WorkflowViewState.IdRef="Sequence_19">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -186,7 +186,7 @@
                   <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into Delivery Time" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540,48" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Version="V5">
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into Delivery Time" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540.8,48" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Version="V5">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable ContentHash="0BaoEEZWQUqrYqWmU47LNw" DesignTimeRectangle="360, 548, 109, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/ctxtIT_LFDAT-LOW' /&gt;" Guid="95d00a2f-933d-462d-9804-2c99a79674c7" InformativeScreenshot="2359fbcdf2242fe582166e8caa2f91a7.png" Reference="JrDxz9CdykmW7n75cQD5bA/iWGKTpjdV0qDTjKAZrf13A" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='List of Inbound Deliveries' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                 </uix:NTypeInto.Target>
@@ -201,7 +201,7 @@
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
               </uix:NTypeInto>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into Delivery time, TO" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540,48" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Version="V5">
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into Delivery time, TO" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540.8,48" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Version="V5">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable ContentHash="pdloRzJvX0KPRY17EPZ6NQ" DesignTimeRectangle="610, 548, 109, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/ctxtIT_LFDAT-HIGH' /&gt;" Guid="22a5d68b-d37b-4997-9d3d-470dcc25f1da" InformativeScreenshot="877daa12f9e99aad33077856ec86dcb5.png" Reference="JrDxz9CdykmW7n75cQD5bA/seL8Dzo7B0aP3UQiB4xNCQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='List of Inbound Deliveries' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                 </uix:NTypeInto.Target>
@@ -216,17 +216,33 @@
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
               </uix:NTypeInto>
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Supplier'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540,48" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Text="[value]" Version="V5">
-                <uix:NTypeInto.Target>
-                  <uix:TargetAnchorable ContentHash="H3oVwIp0XEO9583oS579nA" DesignTimeRectangle="628, 648, 191, 44" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/ctxtIT_LIFNR-LOW' /&gt;" Guid="1690e833-2f9e-499f-99b5-0da49f387651" InformativeScreenshot="16d0c00cbeaba370a3002c93d1de1c1a.png" Reference="JrDxz9CdykmW7n75cQD5bA/0z72vTH5CEGVPyS4UwZjIQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='List of Inbound Deliveries' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                </uix:NTypeInto.Target>
-                <sap:WorkflowViewStateService.ViewState>
-                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                  </scg:Dictionary>
-                </sap:WorkflowViewStateService.ViewState>
-              </uix:NTypeInto>
-              <Sequence sap2010:Annotation.AnnotationText="Make sure the list is exists first" DisplayName="List of Inbound Deliveries" sap:VirtualizedContainerService.HintSize="540,919" sap2010:WorkflowViewState.IdRef="Sequence_18">
+              <uix:NSetText DisplayName="Set Text 'CTextField Vendor's acc…(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540.8,48" sap2010:WorkflowViewState.IdRef="NSetText_1" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Text="[value]" Version="V5">
+                <uix:NSetText.Target>
+                  <uix:TargetAnchorable ContentHash="ouFBuZWlNUOA2jJAiKG2hA" DesignTimeRectangle="431, 772, 131, 33" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/ctxtIT_LIFNR-LOW' /&gt;" Guid="48c3d94c-bd84-4910-83f6-100b73ec1400" InformativeScreenshot="a826da91529597d6aa3c2e96ce47dded.png" Reference="JrDxz9CdykmW7n75cQD5bA/dP9ZfP6IfEmirJ23RD6wlw" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='List of Inbound Deliveries' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NSetText.Target>
+              </uix:NSetText>
+              <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="540.8,168" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                <ui:CommentOut.Body>
+                  <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="480,96" sap2010:WorkflowViewState.IdRef="Sequence_38">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Supplier'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Text="[value]" Version="V5">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="mBX-PiDajUmz68zrxWx8AQ" DesignTimeRectangle="431, 787, 131, 33" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/ctxtIT_LIFNR-LOW' /&gt;" Guid="bb891f26-2847-4140-b55e-954e92d5f528" InformativeScreenshot="4c7721ccf0c33b57919d2aebce6599dd.png" Reference="JrDxz9CdykmW7n75cQD5bA/0z72vTH5CEGVPyS4UwZjIQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='List of Inbound Deliveries' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NTypeInto.Target>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </uix:NTypeInto>
+                  </Sequence>
+                </ui:CommentOut.Body>
+              </ui:CommentOut>
+              <Sequence sap2010:Annotation.AnnotationText="Make sure the list is exists first" DisplayName="List of Inbound Deliveries" sap:VirtualizedContainerService.HintSize="540.8,919.2" sap2010:WorkflowViewState.IdRef="Sequence_18">
                 <Sequence.Variables>
                   <Variable x:TypeArguments="x:String" Name="showTxt" />
                   <Variable x:TypeArguments="x:Boolean" Name="isSAPReady" />
@@ -238,7 +254,7 @@
                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="510,48" sap2010:WorkflowViewState.IdRef="RetryScope_2">
+                <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="510.4,48" sap2010:WorkflowViewState.IdRef="RetryScope_2">
                   <ui:RetryScope.ActivityBody>
                     <ActivityAction>
                       <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="450,24" sap2010:WorkflowViewState.IdRef="Sequence_13">
@@ -292,28 +308,28 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:RetryScope>
-                <Sequence DisplayName="Define list table" sap:VirtualizedContainerService.HintSize="510,312" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                <Sequence DisplayName="Define list table" sap:VirtualizedContainerService.HintSize="510.4,312" sap2010:WorkflowViewState.IdRef="Sequence_15">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       <x:Boolean x:Key="IsPinned">False</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayAfter="1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" InteractionMode="HardwareEvents" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Shortcuts="[d(hk)][d(shift)][k(F6)][u(shift)][u(hk)]" Version="V5">
+                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayAfter="1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" InteractionMode="HardwareEvents" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Shortcuts="[d(hk)][d(shift)][k(F6)][u(shift)][u(hk)]" Version="V5">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                   </uix:NKeyboardShortcuts>
-                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayAfter="1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" InteractionMode="HardwareEvents" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Shortcuts="[d(hk)][d(ctrl)][k(F9)][u(ctrl)][u(hk)]" Version="V5">
+                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayAfter="1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" InteractionMode="HardwareEvents" ScopeIdentifier="8a2d877e-298a-45b5-a5b4-1ac486f78f7f" Shortcuts="[d(hk)][d(ctrl)][k(F9)][u(ctrl)][u(hk)]" Version="V5">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                   </uix:NKeyboardShortcuts>
-                  <Sequence DisplayName="Protection sap switching tab" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Sequence_30">
+                  <Sequence DisplayName="Protection sap switching tab" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="Sequence_30">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">False</x:Boolean>

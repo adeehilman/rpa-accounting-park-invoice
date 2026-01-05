@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Reference to Purchase O…",
+  "Type": "Element",
+  "Id": "Bvix1Wnu20aqA2vnTwtraw",
+  "Reference": "JrDxz9CdykmW7n75cQD5bA/Bvix1Wnu20aqA2vnTwtraw",
+  "ParentRef": "JrDxz9CdykmW7n75cQD5bA/QVWJOmoPDEG8honE2CQCbQ",
+  "Created": "2025-12-23T09:36:00.3890133Z",
+  "Updated": "2025-12-23T09:36:00.3890133Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
